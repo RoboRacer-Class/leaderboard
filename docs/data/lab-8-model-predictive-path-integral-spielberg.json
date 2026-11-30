@@ -5,7 +5,7 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-11-30T22:35:34Z",
+ "generated_at": "2026-11-30T22:43:47Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -33,10 +33,15 @@
    "submissions": [
     {
      "at": "2026-11-30T22:36:17Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "b27117839b5f3c3d",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 7.14,
+      "lap_s": 45.53,
+      "top_mps": 8.8
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-1.json?v=b72368c1"
     }
    ]
   },
@@ -385,6 +390,20 @@
    "used": 9
   },
   {
+   "alias": "Team 1",
+   "at": "2026-11-30T22:36:17Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 7.14,
+    "top_mps": 8.8
+   },
+   "locked": false,
+   "metric": 45.53,
+   "rank": 2,
+   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-1.json?v=b72368c1",
+   "used": 1
+  },
+  {
    "alias": "Team 8",
    "at": "2026-11-30T19:36:12Z",
    "attempt": 1,
@@ -394,7 +413,7 @@
    },
    "locked": false,
    "metric": 60.32,
-   "rank": 2,
+   "rank": 3,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-8.json?v=812cd6bc",
    "used": 1
   },
@@ -408,7 +427,7 @@
    },
    "locked": false,
    "metric": 61.41,
-   "rank": 3,
+   "rank": 4,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-4.json?v=f50d27bd",
    "used": 1
   },
@@ -422,7 +441,7 @@
    },
    "locked": false,
    "metric": 68.16,
-   "rank": 4,
+   "rank": 5,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-7.json?v=7e2ee990",
    "used": 5
   },
@@ -436,7 +455,7 @@
    },
    "locked": false,
    "metric": 70.53,
-   "rank": 5,
+   "rank": 6,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-10.json?v=68d4e54d",
    "used": 2
   },
@@ -450,7 +469,7 @@
    },
    "locked": false,
    "metric": 96.19,
-   "rank": 6,
+   "rank": 7,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-13.json?v=1272e227",
    "used": 1
   },
@@ -464,7 +483,7 @@
    },
    "locked": false,
    "metric": 113.08,
-   "rank": 7,
+   "rank": 8,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-3.json?v=38e38f69",
    "used": 2
   }
@@ -473,11 +492,6 @@
  "slug": "lab-8-model-predictive-path-integral-spielberg",
  "title": "Lab 8: Model Predictive Path Integral \u00b7 Spielberg, fastest clean lap",
  "unranked": [
-  {
-   "alias": "Team 1",
-   "locked": false,
-   "used": 1
-  },
   {
    "alias": "Team 2",
    "locked": false,

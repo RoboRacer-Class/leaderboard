@@ -5,7 +5,7 @@
  "board_title": "Levine, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-11-30T22:35:34Z",
+ "generated_at": "2026-11-30T22:43:47Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -33,10 +33,15 @@
    "submissions": [
     {
      "at": "2026-11-30T22:36:17Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "b27117839b5f3c3d",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 5.57,
+      "lap_s": 11.05,
+      "top_mps": 8.09
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-levine/team-1.json?v=8855f737"
     }
    ]
   },
@@ -393,6 +398,20 @@
    "used": 9
   },
   {
+   "alias": "Team 1",
+   "at": "2026-11-30T22:36:17Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 5.57,
+    "top_mps": 8.09
+   },
+   "locked": false,
+   "metric": 11.05,
+   "rank": 2,
+   "replay": "replays/lab-8-model-predictive-path-integral-levine/team-1.json?v=8855f737",
+   "used": 1
+  },
+  {
    "alias": "Team 4",
    "at": "2026-11-27T19:41:35Z",
    "attempt": 1,
@@ -402,7 +421,7 @@
    },
    "locked": false,
    "metric": 13.95,
-   "rank": 2,
+   "rank": 3,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-4.json?v=c6157d29",
    "used": 1
   },
@@ -416,7 +435,7 @@
    },
    "locked": false,
    "metric": 15.04,
-   "rank": 3,
+   "rank": 4,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-8.json?v=183fda01",
    "used": 1
   },
@@ -430,7 +449,7 @@
    },
    "locked": false,
    "metric": 17.59,
-   "rank": 4,
+   "rank": 5,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-7.json?v=839e75e8",
    "used": 5
   },
@@ -444,7 +463,7 @@
    },
    "locked": false,
    "metric": 18.5,
-   "rank": 5,
+   "rank": 6,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-10.json?v=688239b4",
    "used": 2
   },
@@ -458,7 +477,7 @@
    },
    "locked": false,
    "metric": 25.03,
-   "rank": 6,
+   "rank": 7,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-13.json?v=8f75b143",
    "used": 1
   },
@@ -472,7 +491,7 @@
    },
    "locked": false,
    "metric": 27.33,
-   "rank": 7,
+   "rank": 8,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-3.json?v=fd3e9ba6",
    "used": 2
   }
@@ -481,11 +500,6 @@
  "slug": "lab-8-model-predictive-path-integral-levine",
  "title": "Lab 8: Model Predictive Path Integral \u00b7 Levine, fastest clean lap",
  "unranked": [
-  {
-   "alias": "Team 1",
-   "locked": false,
-   "used": 1
-  },
   {
    "alias": "Team 2",
    "locked": false,

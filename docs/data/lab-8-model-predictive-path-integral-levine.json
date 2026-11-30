@@ -5,7 +5,7 @@
  "board_title": "Levine, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-11-30T19:39:55Z",
+ "generated_at": "2026-11-30T19:48:22Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -302,10 +302,15 @@
    "submissions": [
     {
      "at": "2026-11-30T19:36:12Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "d07ee497775718a5",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 3.86,
+      "lap_s": 15.04,
+      "top_mps": 4.96
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-levine/team-8.json?v=183fda01"
     }
    ]
   },
@@ -394,6 +399,20 @@
    "used": 1
   },
   {
+   "alias": "Team 8",
+   "at": "2026-11-30T19:36:12Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 3.86,
+    "top_mps": 4.96
+   },
+   "locked": false,
+   "metric": 15.04,
+   "rank": 3,
+   "replay": "replays/lab-8-model-predictive-path-integral-levine/team-8.json?v=183fda01",
+   "used": 1
+  },
+  {
    "alias": "Team 7",
    "at": "2026-11-14T23:09:05Z",
    "attempt": 5,
@@ -403,7 +422,7 @@
    },
    "locked": false,
    "metric": 17.59,
-   "rank": 3,
+   "rank": 4,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-7.json?v=839e75e8",
    "used": 5
   },
@@ -417,7 +436,7 @@
    },
    "locked": false,
    "metric": 18.5,
-   "rank": 4,
+   "rank": 5,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-10.json?v=688239b4",
    "used": 2
   },
@@ -431,7 +450,7 @@
    },
    "locked": false,
    "metric": 25.03,
-   "rank": 5,
+   "rank": 6,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-13.json?v=8f75b143",
    "used": 1
   },
@@ -445,7 +464,7 @@
    },
    "locked": false,
    "metric": 27.33,
-   "rank": 6,
+   "rank": 7,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-3.json?v=fd3e9ba6",
    "used": 2
   }
@@ -468,11 +487,6 @@
    "alias": "Team 6",
    "locked": false,
    "used": 0
-  },
-  {
-   "alias": "Team 8",
-   "locked": false,
-   "used": 1
   },
   {
    "alias": "Team 9",

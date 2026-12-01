@@ -5,7 +5,7 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-01T00:23:37Z",
+ "generated_at": "2026-12-01T01:04:36Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -159,6 +159,18 @@
       "lap_s": 113.12,
       "top_mps": 3.32
      }
+    },
+    {
+     "at": "2026-12-01T00:31:44Z",
+     "full": true,
+     "graded": true,
+     "id": "c61318b8107a557a",
+     "metrics": {
+      "avg_mps": 9.71,
+      "lap_s": 33.77,
+      "top_mps": 13.22
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-3.json?v=336f472b"
     }
    ]
   },
@@ -410,6 +422,20 @@
  "requirement": "full marks on compilation, the five MPPI checks and Spielberg (one clean lap)",
  "rows": [
   {
+   "alias": "Team 3",
+   "at": "2026-12-01T00:31:44Z",
+   "attempt": 6,
+   "extras": {
+    "avg_mps": 9.71,
+    "top_mps": 13.22
+   },
+   "locked": false,
+   "metric": 33.77,
+   "rank": 1,
+   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-3.json?v=336f472b",
+   "used": 6
+  },
+  {
    "alias": "Team 5",
    "at": "2026-11-17T03:26:29Z",
    "attempt": 9,
@@ -419,7 +445,7 @@
    },
    "locked": false,
    "metric": 37.49,
-   "rank": 1,
+   "rank": 2,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-5.json?v=5ca652a4",
    "used": 9
   },
@@ -433,7 +459,7 @@
    },
    "locked": false,
    "metric": 45.53,
-   "rank": 2,
+   "rank": 3,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-1.json?v=b72368c1",
    "used": 1
   },
@@ -447,7 +473,7 @@
    },
    "locked": false,
    "metric": 60.32,
-   "rank": 3,
+   "rank": 4,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-8.json?v=812cd6bc",
    "used": 1
   },
@@ -461,7 +487,7 @@
    },
    "locked": false,
    "metric": 61.41,
-   "rank": 4,
+   "rank": 5,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-4.json?v=f50d27bd",
    "used": 1
   },
@@ -475,7 +501,7 @@
    },
    "locked": false,
    "metric": 68.16,
-   "rank": 5,
+   "rank": 6,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-7.json?v=7e2ee990",
    "used": 5
   },
@@ -489,7 +515,7 @@
    },
    "locked": false,
    "metric": 70.53,
-   "rank": 6,
+   "rank": 7,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-10.json?v=68d4e54d",
    "used": 2
   },
@@ -503,23 +529,9 @@
    },
    "locked": false,
    "metric": 96.19,
-   "rank": 7,
+   "rank": 8,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-13.json?v=1272e227",
    "used": 1
-  },
-  {
-   "alias": "Team 3",
-   "at": "2026-11-13T17:45:06Z",
-   "attempt": 2,
-   "extras": {
-    "avg_mps": 2.97,
-    "top_mps": 3.32
-   },
-   "locked": false,
-   "metric": 113.06,
-   "rank": 8,
-   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-3.json?v=613050ba",
-   "used": 5
   }
  ],
  "schema": "ese6150/leaderboard/v1",

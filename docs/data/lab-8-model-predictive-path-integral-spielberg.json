@@ -5,7 +5,7 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-01T02:26:32Z",
+ "generated_at": "2026-12-01T02:46:39Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -104,10 +104,15 @@
    "submissions": [
     {
      "at": "2026-12-01T02:24:24Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "a67c108112b683ba",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 1.78,
+      "lap_s": 190.9,
+      "top_mps": 1.94
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-2.json?v=60fb005a"
     }
    ]
   },
@@ -540,17 +545,26 @@
    "rank": 8,
    "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-13.json?v=1272e227",
    "used": 1
+  },
+  {
+   "alias": "Team 2",
+   "at": "2026-12-01T02:24:24Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 1.78,
+    "top_mps": 1.94
+   },
+   "locked": false,
+   "metric": 190.9,
+   "rank": 9,
+   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-2.json?v=60fb005a",
+   "used": 1
   }
  ],
  "schema": "ese6150/leaderboard/v1",
  "slug": "lab-8-model-predictive-path-integral-spielberg",
  "title": "Lab 8: Model Predictive Path Integral \u00b7 Spielberg, fastest clean lap",
  "unranked": [
-  {
-   "alias": "Team 2",
-   "locked": false,
-   "used": 1
-  },
   {
    "alias": "Team 6",
    "locked": false,

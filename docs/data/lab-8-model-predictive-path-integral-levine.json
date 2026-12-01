@@ -5,7 +5,7 @@
  "board_title": "Levine, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-01T02:26:32Z",
+ "generated_at": "2026-12-01T02:46:39Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [],
  "metric": {
@@ -104,10 +104,15 @@
    "submissions": [
     {
      "at": "2026-12-01T02:24:24Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "a67c108112b683ba",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 1.37,
+      "lap_s": 44.7,
+      "top_mps": 1.56
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-levine/team-2.json?v=f4b49cf9"
     }
    ]
   },
@@ -548,17 +553,26 @@
    "rank": 8,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-13.json?v=8f75b143",
    "used": 1
+  },
+  {
+   "alias": "Team 2",
+   "at": "2026-12-01T02:24:24Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 1.37,
+    "top_mps": 1.56
+   },
+   "locked": false,
+   "metric": 44.7,
+   "rank": 9,
+   "replay": "replays/lab-8-model-predictive-path-integral-levine/team-2.json?v=f4b49cf9",
+   "used": 1
   }
  ],
  "schema": "ese6150/leaderboard/v1",
  "slug": "lab-8-model-predictive-path-integral-levine",
  "title": "Lab 8: Model Predictive Path Integral \u00b7 Levine, fastest clean lap",
  "unranked": [
-  {
-   "alias": "Team 2",
-   "locked": false,
-   "used": 1
-  },
   {
    "alias": "Team 6",
    "locked": false,

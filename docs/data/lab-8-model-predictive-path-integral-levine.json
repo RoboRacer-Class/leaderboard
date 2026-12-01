@@ -5,7 +5,7 @@
  "board_title": "Levine, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-01T22:18:15Z",
+ "generated_at": "2026-12-01T22:58:28Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [
   {
@@ -19,7 +19,7 @@
    "locked": false,
    "metric": 19.54,
    "replay": "replays/lab-8-model-predictive-path-integral-levine/team-14.json?v=02dc112d",
-   "used": 1
+   "used": 2
   }
  ],
  "metric": {
@@ -122,6 +122,13 @@
       "top_mps": 4.41
      },
      "replay": "replays/lab-8-model-predictive-path-integral-levine/team-14.json?v=02dc112d"
+    },
+    {
+     "at": "2026-12-01T22:51:24Z",
+     "full": false,
+     "graded": true,
+     "id": "a58255234e932d15",
+     "metrics": null
     }
    ]
   },

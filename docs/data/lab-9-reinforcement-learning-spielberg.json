@@ -5,7 +5,7 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-01T02:57:18Z",
+ "generated_at": "2026-12-02T03:28:02Z",
  "lab_title": "Lab 9: Reinforcement Learning",
  "late": [],
  "metric": {
@@ -131,7 +131,15 @@
   "Team 13": {
    "locked": false,
    "owner": "group-13",
-   "submissions": []
+   "submissions": [
+    {
+     "at": "2026-12-02T03:26:23Z",
+     "full": false,
+     "graded": false,
+     "id": "024dc6bcba82b403",
+     "metrics": null
+    }
+   ]
   },
   "Team 14": {
    "locked": false,
@@ -483,7 +491,7 @@
   {
    "alias": "Team 13",
    "locked": false,
-   "used": 0
+   "used": 1
   }
  ]
 }

@@ -5,9 +5,23 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-02T03:28:02Z",
+ "generated_at": "2026-12-02T03:46:26Z",
  "lab_title": "Lab 9: Reinforcement Learning",
- "late": [],
+ "late": [
+  {
+   "alias": "Team 13",
+   "at": "2026-12-02T03:26:23Z",
+   "attempt": 1,
+   "extras": {
+    "avg_mps": 5.96,
+    "top_mps": 6.0
+   },
+   "locked": false,
+   "metric": 57.19,
+   "replay": "replays/lab-9-reinforcement-learning-spielberg/team-13.json?v=04878f08",
+   "used": 1
+  }
+ ],
  "metric": {
   "direction": "lower",
   "extras": [
@@ -134,10 +148,15 @@
    "submissions": [
     {
      "at": "2026-12-02T03:26:23Z",
-     "full": false,
-     "graded": false,
+     "full": true,
+     "graded": true,
      "id": "024dc6bcba82b403",
-     "metrics": null
+     "metrics": {
+      "avg_mps": 5.96,
+      "lap_s": 57.19,
+      "top_mps": 6.0
+     },
+     "replay": "replays/lab-9-reinforcement-learning-spielberg/team-13.json?v=04878f08"
     }
    ]
   },
@@ -487,11 +506,6 @@
    "alias": "Team 9",
    "locked": false,
    "used": 0
-  },
-  {
-   "alias": "Team 13",
-   "locked": false,
-   "used": 1
   }
  ]
 }

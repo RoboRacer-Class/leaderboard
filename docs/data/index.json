@@ -1,6 +1,6 @@
 {
  "classroom": "ese-6150",
- "generated_at": "2026-12-02T03:28:02Z",
+ "generated_at": "2026-12-02T03:46:26Z",
  "labs": [
   {
    "anonymous": true,
@@ -489,9 +489,9 @@
    "cap": null,
    "due": "2026-12-01T04:59:00Z",
    "file": "lab-9-reinforcement-learning-spielberg.json",
-   "generated_at": "2026-12-02T03:28:02Z",
+   "generated_at": "2026-12-02T03:46:26Z",
    "lab_title": "Lab 9: Reinforcement Learning",
-   "late": 0,
+   "late": 1,
    "metric": {
     "direction": "lower",
     "extras": [
@@ -518,7 +518,7 @@
    "slug": "lab-9-reinforcement-learning-spielberg",
    "tab_title": "Lab 9: RL",
    "title": "Lab 9: Reinforcement Learning",
-   "unranked": 3
+   "unranked": 2
   }
  ],
  "org": "RoboRacer-Class",

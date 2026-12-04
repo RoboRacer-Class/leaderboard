@@ -5,21 +5,21 @@
  "board_title": "Spielberg, fastest clean lap",
  "cap": null,
  "due": "2026-12-01T04:59:00Z",
- "generated_at": "2026-12-04T02:41:06Z",
+ "generated_at": "2026-12-04T03:38:51Z",
  "lab_title": "Lab 8: Model Predictive Path Integral",
  "late": [
   {
    "alias": "Team 14",
-   "at": "2026-12-02T01:55:44Z",
-   "attempt": 3,
+   "at": "2026-12-04T03:29:53Z",
+   "attempt": 5,
    "extras": {
-    "avg_mps": 4.95,
+    "avg_mps": 4.75,
     "top_mps": 5.0
    },
    "locked": false,
-   "metric": 67.66,
-   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-14.json?v=77987f7f",
-   "used": 4
+   "metric": 67.62,
+   "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-14.json?v=265460e9",
+   "used": 5
   }
  ],
  "metric": {
@@ -151,6 +151,18 @@
       "lap_s": 67.66,
       "top_mps": 5.0
      }
+    },
+    {
+     "at": "2026-12-04T03:29:53Z",
+     "full": true,
+     "graded": true,
+     "id": "f7f5091acbf66fc3",
+     "metrics": {
+      "avg_mps": 4.75,
+      "lap_s": 67.62,
+      "top_mps": 5.0
+     },
+     "replay": "replays/lab-8-model-predictive-path-integral-spielberg/team-14.json?v=265460e9"
     }
    ]
   },
